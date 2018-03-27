@@ -1,6 +1,6 @@
 * RasPi Zero W セットアップ法
 
-NOOBSをダウンロード
+1. NOOBSをダウンロード
 
     NOOBS
     Offline and network install
