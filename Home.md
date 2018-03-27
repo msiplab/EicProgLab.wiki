@@ -1,4 +1,8 @@
-* RasPi Zero WH セットアップ法
+* RasPi Zero W セットアップ法
+
+NOOBSをダウンロード
+
+https://www.raspberrypi.org/downloads/noobs/
 
 1. Raspbian Desktop をダウンロード
 
