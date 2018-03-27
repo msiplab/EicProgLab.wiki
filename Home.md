@@ -1,6 +1,6 @@
 * RasPi Zero W セットアップ法
 
-http://deviceplus.jp/hobby/raspberrypi_entry_056/
+https://www.raspberrypi.org/documentation/installation/noobs.md
 
 1. NOOBSもしくはRaspbian をダウンロード
 
