@@ -1,1 +1,1 @@
-Copyright © 新潟大学工学部工学科電子情報通信プログラム， All rights reserved.
+Copyright © 新潟大学　工学部　工学科　電子情報通信プログラム， All rights reserved.
