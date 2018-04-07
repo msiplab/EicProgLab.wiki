@@ -12,10 +12,10 @@ NOOBS v.2.4.2 を利用した場合について説明します。
 
 # その他の設定
 
-1. スクリーンショット
-1. ファイルのバックアップ
-1. メール送受信
-1. コマンド
+1. [スクリーンショット](https://github.com/msiplab/EicProgLab/wiki/スクリーンショット)
+1. [ファイルのバックアップ](https://github.com/msiplab/EicProgLab/wiki/ファイルのバックアップ)
+1. [メール送受信](https://github.com/msiplab/EicProgLab/wiki/メール送受信)
+1. [コマンド](https://github.com/msiplab/EicProgLab/wiki/コマンド)
 
 # 補足
 
