@@ -31,4 +31,4 @@ https://www.raspberrypi.org/downloads/
 
 ## SDカードへの書き込み
 
-https://www.raspberrypi.org/documentation/installation/installing-images/README.md
+https://www.raspberrypi.org/documentation/installation/installing-images/
