@@ -10,7 +10,7 @@
 
 NOOBS v.2.4.2 を利用した場合について説明します。
 
-# その他の設定
+# その他
 
 1. [スクリーンショット](https://github.com/msiplab/EicProgLab/wiki/スクリーンショット)
 1. [ファイルのバックアップ](https://github.com/msiplab/EicProgLab/wiki/ファイルのバックアップ)
