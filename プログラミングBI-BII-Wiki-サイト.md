@@ -18,7 +18,7 @@ NOOBS v.2.4.2 を利用した場合について説明します。（\today 現�
 
 https://www.raspberrypi.org/documentation/installation/noobs.md
 
-## NOOBSもしくはRaspbian をダウンロード
+## NOOBSもしくはRaspbian のダウンロード
 
 https://www.raspberrypi.org/downloads/
 
