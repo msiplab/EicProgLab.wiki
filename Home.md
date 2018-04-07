@@ -12,9 +12,9 @@
 
 NOOBS v.2.4.2 を利用した場合について説明します。
 
-## その他
+## 便利な機能
 
-1. [エディタ設定](https://github.com/msiplab/EicProgLab/wiki/エディタ設定)
+1. [エディタ](https://github.com/msiplab/EicProgLab/wiki/エディタ)
 1. [スクリーンショット](https://github.com/msiplab/EicProgLab/wiki/スクリーンショット)
 1. [ファイルのバックアップ](https://github.com/msiplab/EicProgLab/wiki/ファイルのバックアップ)
 1. [メール送受信](https://github.com/msiplab/EicProgLab/wiki/メール送受信)
