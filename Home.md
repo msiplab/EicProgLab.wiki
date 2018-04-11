@@ -1,5 +1,32 @@
 # プログラミングBI/BII 関連情報
 
+## 準備
+
+演習を実施するために必要なものを以下にまとめます。
+
+### 各自で用意するもの-
+
+
+- Raspberry Pi Zero もしくは Zero W もしくは Zero WH
+- Micro-B USB電源（5V, 1.0A以上，スマートフォン用のもので代用可）
+- HDMI-mini（オス）/ HDMI （メス）変換器
+- MicroSD 8GB以上（NOOBSもしくはRaspbianを予め書き込んでおくこと）
+
+
+*推奨：　Pi Zero W Official Starter Kit 8GB V2*
+
+
+### 大学で用意するもの
+
+![](./materials/P1010279.JPG)
+![](./materials/P1010283.JPG)
+
+- モニタ（HDMI接続）
+- 4ポートUSBハブ（Micro-B USB接続）
+- キーボード（Type-A USB接続）
+- マウス（Type-A USB接続）
+
+
 ## セットアップ手順
 
 セットアップの手順について概説する。セットアップの流れは以下のとおりです。
