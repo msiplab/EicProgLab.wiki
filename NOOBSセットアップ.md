@@ -26,4 +26,4 @@ width="360px"></p>
 
 
 ***
-[Home](https://github.com/msiplab/EicProgLab/wiki)
+[Home](https://github.com/msiplab/EicProgLab/wiki) [キーボード・マウス設定](https://github.com/msiplab/EicProgLab/wiki/キーボード・マウス設定)
