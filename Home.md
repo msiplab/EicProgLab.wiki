@@ -4,8 +4,10 @@
 
 演習を実施するために必要なものを以下にまとめます。
 
-### 各自で用意するもの-
+### 各自で用意するもの
 
+<img src="https://github.com/msiplab/EicProgLab/wiki//materials/P1010287.JPG"
+width="720px">
 
 - Raspberry Pi Zero もしくは Zero W もしくは Zero WH
 - Micro-B USB電源（5V, 1.0A以上，スマートフォン用のもので代用可）
@@ -18,8 +20,10 @@
 
 ### 大学で用意するもの
 
-![](./materials/P1010279.JPG)
-![](./materials/P1010283.JPG)
+<img src="https://github.com/msiplab/EicProgLab/wiki//materials/P1010279.JPG"
+ width="720px">
+<img src="https://github.com/msiplab/EicProgLab/wiki//materials/P1010283.JPG"
+ width="720px">
 
 - モニタ（HDMI接続）
 - 4ポートUSBハブ（Micro-B USB接続）
@@ -62,3 +66,4 @@ https://www.raspberrypi.org/downloads/
 ### SDカードへの書き込み
 
 https://www.raspberrypi.org/documentation/installation/installing-images/
+{./materials/P1010287.JPG}
