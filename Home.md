@@ -22,8 +22,6 @@ width="360px">
 </p>
 
 
-
-
 ### 大学で用意するもの
 
 
@@ -38,7 +36,6 @@ width="360px">
 <img src="https://github.com/msiplab/EicProgLab/wiki/materials/P1010283.JPG"
  width="360px">
 </p>
-
 
 
 ## セットアップ手順
