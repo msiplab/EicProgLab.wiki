@@ -7,7 +7,7 @@
 ### 各自で用意するもの
 
 <img src="https://github.com/msiplab/EicProgLab/wiki//materials/P1010287.JPG"
-width="360px">
+width="360px" align="center">
 
 - Raspberry Pi Zero もしくは Zero W もしくは Zero WH
 - Micro-B USB電源（5V, 1.0A以上，スマートフォン用のもので代用可）
