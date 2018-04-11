@@ -6,8 +6,10 @@
 
 ### 各自で用意するもの
 
-<img src="https://github.com/msiplab/EicProgLab/wiki//materials/P1010287.JPG"
-width="360px" align="center">
+<p align="center">
+<img src="https://github.com/msiplab/EicProgLab/wiki/materials/P1010287.JPG"
+width="360px">
+</p>
 
 - Raspberry Pi Zero もしくは Zero W もしくは Zero WH
 - Micro-B USB電源（5V, 1.0A以上，スマートフォン用のもので代用可）
@@ -20,10 +22,12 @@ width="360px" align="center">
 
 ### 大学で用意するもの
 
-<img src="https://github.com/msiplab/EicProgLab/wiki//materials/P1010279.JPG"
+<p align="center">
+<img src="https://github.com/msiplab/EicProgLab/wiki/materials/P1010279.JPG"
  width="360px">
-<img src="https://github.com/msiplab/EicProgLab/wiki//materials/P1010283.JPG"
+<img src="https://github.com/msiplab/EicProgLab/wiki/materials/P1010283.JPG"
  width="360px">
+</p>
 
 - モニタ（HDMI接続）
 - 4ポートUSBハブ（Micro-B USB接続）
