@@ -73,4 +73,3 @@ https://www.raspberrypi.org/downloads/
 ### SDカードへの書き込み
 
 https://www.raspberrypi.org/documentation/installation/installing-images/
-{./materials/P1010287.JPG}
